@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spin Wheel Lucky</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="loader">
+        <div class="spinner"></div>
+        <p class="loader-text">Spin Wheel Lucky</p>
+    </div>
+
+    <div id="app-container" class="app-container hidden">
+        <header class="app-header">
+            <h1>Spin Wheel Lucky</h1>
+        </header>
+
+        <main class="app-content list-page">
+            <div id="wheel-list"></div>
+            <p id="empty-list-message" class="subtitle">
+                Belum ada undian. Klik tombol '+' untuk membuat yang baru.
+            </p>
+        </main>
+
+        <a href="editor.html" class="fab">+</a>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

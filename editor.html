@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor Undian</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <a href="index.html" class="back-button">&larr;</a>
+            <h1 id="editor-title">Buat Undian Baru</h1>
+        </header>
+
+        <main class="app-content editor-page">
+            <div style="width:100%">
+                <input type="text" id="wheel-title-input" placeholder="Judul Undian...">
+                
+                <div class="participant-manager">
+                    <label>Peserta:</label>
+                    <div class="input-group">
+                        <input type="text" id="name-input" placeholder="Masukkan nama...">
+                        <button id="add-name-btn">Tambah</button>
+                    </div>
+                    <div id="participants-list">
+                        </div>
+                </div>
+            </div>
+
+            <div class="editor-actions">
+                <a href="index.html" class="button-secondary">Batal</a>
+                <button id="save-wheel-btn" class="button-primary">Simpan</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="editor.js"></script>
+</body>
+</html>
